@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "baseUrl": "src"
+  },
+  "include": ["src/**/*", "src/pages/master-data/partyfunctionCodes/componets/AddPartyFunctionCodes.js", "src/pages/master-data/cutOffTime/componets/ViewCutOffTime.js"],
+  "exclude": ["node_modules"]
+}

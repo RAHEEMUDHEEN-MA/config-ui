@@ -1,0 +1,21 @@
+.chart-container {
+    position: relative; /* Position relative for absolute children */
+    /* display: inline-block; Allow width based on chart size */
+  }
+  
+  .chart-label {
+    position: absolute; /* Position the label absolutely */
+    top: 50%; /* Center vertically */
+    left: 40%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Offset by half the width and height */
+    font-size: 16px; /* Adjust font size as needed */
+    font-weight: bold; /* Make the text bold */
+    color: #333; /* Change color as needed */
+  }
+  .center-label-span{
+    color: #b0b0b0; /* Change color as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }

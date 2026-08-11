@@ -1,0 +1,104 @@
+{
+  "name": "config-ui",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://www.raheemudheen.com/",
+  "dependencies": {
+    "@ant-design/colors": "^6.0.0",
+    "@ant-design/icons": "^4.7.0",
+    "@emotion/react": "^11.10.4",
+    "@emotion/styled": "^11.10.4",
+    "@mui/icons-material": "^5.14.12",
+    "@mui/material": "^5.10.6",
+    "@reduxjs/toolkit": "^1.8.5",
+    "apexcharts": "^3.35.5",
+    "diff": "^8.0.3",
+    "formik": "^2.2.9",
+    "framer-motion": "^7.3.6",
+    "js-base64": "^3.7.5",
+    "lodash": "^4.17.21",
+    "lottie-react": "^2.4.1",
+    "lucide-react": "^1.31.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-apexcharts": "^1.4.0",
+    "react-copy-to-clipboard": "^5.1.0",
+    "react-device-detect": "^2.2.2",
+    "react-diff-view": "^3.3.2",
+    "react-dom": "^18.2.0",
+    "react-element-to-jsx-string": "^15.0.0",
+    "react-perfect-scrollbar": "^1.5.8",
+    "react-redux": "^8.0.4",
+    "react-router-dom": "^6.4.1",
+    "react-syntax-highlighter": "^15.5.0",
+    "redux": "^4.2.0",
+    "redux-logger": "^3.0.6",
+    "redux-saga": "^1.2.3",
+    "simplebar": "^5.3.8",
+    "simplebar-react": "^2.4.1",
+    "sonner": "^2.0.8",
+    "typescript": "4.8.3",
+    "yup": "^0.32.11"
+  },
+  "scripts": {
+    "start": "vite",
+    "release:dev-meta": "node scripts/create-dev-release.js",
+    "release:prod-meta": "node scripts/create-prod-release.js",
+    "version:set": "bash ./scripts/set-version.sh",
+    "version:bump-commit": "bash ./scripts/bump-and-commit.sh",
+    "version:bump-commit-tag": "bash ./scripts/bump-and-commit.sh",
+    "build:dev": "vite build --mode development",
+    "build:prod": "vite build --mode production",
+    "build:qa": "vite build --mode qa",
+    "build:staging": "vite build --mode staging",
+    "build": "vite build",
+    "deploy:dev:local": "bash ./scripts/deploy-local.sh dev",
+    "deploy:prod:local": "bash ./scripts/deploy-local.sh prod",
+    "rollback:dev:local": "bash ./scripts/rollback-local.sh dev",
+    "rollback:prod:local": "bash ./scripts/rollback-local.sh prod",
+    "preview": "vite preview"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "babel": {
+    "presets": [
+      "@babel/preset-react"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/core": "^7.21.4",
+    "@babel/eslint-parser": "^7.21.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "eslint": "^8.38.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-config-react-app": "^7.0.1",
+    "eslint-plugin-flowtype": "^8.0.3",
+    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-jsx-a11y": "^6.7.1",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^2.8.7",
+    "rollup-plugin-visualizer": "^6.0.5",
+    "vite": "^5.4.21",
+    "vite-jsconfig-paths": "^2.0.1",
+    "vite-plugin-env-compatible": "^2.0.1",
+    "vite-plugin-svgr": "^4.5.0"
+  }
+}
